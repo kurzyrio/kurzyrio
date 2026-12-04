@@ -87,11 +87,11 @@
 
 <table>
   <tr>
-    <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=kurzyrio&show_icons=true&hide_border=false&bg_color=1e172a&title_color=ffb7d5&icon_color=d8b4fe&text_color=f3e8ff&border_color=ffb7d5&border_radius=16" alt="kurzyrio GitHub Stats" height="175" />
+    <td align="center" width="50%">
+      <img src="./assets/stats-card.svg" alt="kurzyrio GitHub Stats" width="100%" />
     </td>
-    <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kurzyrio&layout=compact&hide_border=false&bg_color=1e172a&title_color=ffb7d5&text_color=f3e8ff&border_color=d8b4fe&border_radius=16" alt="Top Languages" height="175" />
+    <td align="center" width="50%">
+      <img src="./assets/langs-card.svg" alt="Top Languages" width="100%" />
     </td>
   </tr>
 </table>
@@ -100,7 +100,9 @@
 
 <br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kurzyrio&bg_color=1e172a&color=ffb7d5&line=d8b4fe&point=a7f3d0&area=true&area_color=ffb7d5&hide_border=false&border_color=ffb7d5&radius=16&custom_title=kurzyrio's%20pastel%20contribution%20graph%20%E2%9C%A7" alt="kurzyrio contribution graph" width="100%" />
+### 🌸 pastel contribution calendar
+
+<img src="https://ghchart.rshah.org/ffb7d5/kurzyrio" alt="kurzyrio pastel pink contribution chart" width="100%" />
 
 <br /><br />
 

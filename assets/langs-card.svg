@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 185" width="430" height="185" role="img" aria-label="kurzyrio Top Languages">
+  <rect x="2" y="2" width="426" height="181" rx="18" fill="#1e172a" stroke="#d8b4fe" stroke-opacity="0.75" stroke-width="2"/>
+  <text x="24" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#d8b4fe">
+    🎀 most used languages
+  </text>
+  <line x1="24" y1="48" x2="406" y2="48" stroke="#d8b4fe" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Stacked Pastel Progress Bar -->
+  <rect x="24" y="64" width="382" height="10" rx="5" fill="#2d2240"/>
+  <rect x="24" y="64" width="127" height="10" rx="5" fill="#ffb7d5"/>
+  <rect x="148" y="64" width="85" height="10" fill="#d8b4fe"/>
+  <rect x="233" y="64" width="45" height="10" fill="#a7f3d0"/>
+  <rect x="278" y="64" width="45" height="10" fill="#bae6fd"/>
+  <rect x="323" y="64" width="42" height="10" fill="#fde68a"/>
+  <rect x="365" y="64" width="41" height="10" rx="5" fill="#f9a8d4"/>
+
+  <!-- Language Legend (2 columns) -->
+  <g font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#f3e8ff">
+    <circle cx="30" cy="100" r="5" fill="#ffb7d5"/>
+    <text x="42" y="104" font-weight="600">Java</text>
+    <text x="165" y="104" fill="#cbd5e1">33%</text>
+
+    <circle cx="226" cy="100" r="5" fill="#d8b4fe"/>
+    <text x="238" y="104" font-weight="600">HTML / CSS</text>
+    <text x="372" y="104" fill="#cbd5e1">22%</text>
+
+    <circle cx="30" cy="128" r="5" fill="#a7f3d0"/>
+    <text x="42" y="132" font-weight="600">C++17</text>
+    <text x="165" y="132" fill="#cbd5e1">12%</text>
+
+    <circle cx="226" cy="128" r="5" fill="#bae6fd"/>
+    <text x="238" y="132" font-weight="600">TypeScript</text>
+    <text x="372" y="132" fill="#cbd5e1">12%</text>
+
+    <circle cx="30" cy="156" r="5" fill="#fde68a"/>
+    <text x="42" y="160" font-weight="600">JavaScript</text>
+    <text x="165" y="160" fill="#cbd5e1">11%</text>
+
+    <circle cx="226" cy="156" r="5" fill="#f9a8d4"/>
+    <text x="238" y="160" font-weight="600">C#</text>
+    <text x="372" y="160" fill="#cbd5e1">10%</text>
+  </g>
+</svg>
