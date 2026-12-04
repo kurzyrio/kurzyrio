@@ -28,29 +28,62 @@
 
 <img src="./assets/divider.svg" alt="divider" width="100%" />
 
-</div>
+<!-- Bento Grid: About Me + Currently Cooking -->
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/about-card.svg" alt="About Me" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/currently-card.svg" alt="Currently Cooking" width="100%" />
+    </td>
+  </tr>
+</table>
 
-### 🌸 about me `(｡•ᴗ•｡)♡`
+<img src="./assets/divider.svg" alt="divider" width="100%" />
 
-- 🎮 **currently building:** [**You're-IT-2.0**](https://github.com/kurzyrio/Youre-IT-2.0) — a 2.5D pixel-art AI server tycoon & IT life simulation (`C++17` / `SFML 3`)
-- 🚌 **community project:** [**SkwelaDabaw**](https://github.com/kurzyrio/SkwelaDabaw) — offline-first campus, transit & timetable companion for Davao City students (`TypeScript`)
-- ☕ **minecraft / java:** tinkering with [**RZXCore**](https://github.com/kurzyrio/RZXCore) & [**RZXPets**](https://github.com/kurzyrio/RZXPets)
-- 🌏 **timezone:** `UTC +08:00` (Philippines)
-- ✨ **vibe:** cozy pixel aesthetics, clean systems & shipping things that feel alive
+### 🌸 highlighted projects
 
-<div align="center">
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/kurzyrio/Youre-IT-2.0">
+        <img src="./assets/project-youre-it.svg" alt="Youre-IT-2.0" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/kurzyrio/SkwelaDabaw">
+        <img src="./assets/project-skweladabaw.svg" alt="SkwelaDabaw" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/kurzyrio/RZXCore">
+        <img src="./assets/project-rzxcore.svg" alt="RZXCore" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/kurzyrio/RZXPets">
+        <img src="./assets/project-rzxpets.svg" alt="RZXPets" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
 <img src="./assets/divider.svg" alt="divider" width="100%" />
 
 ### 🎀 tech stack &amp; tools
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=cpp,ts,js,java,react,nextjs,tailwind,nodejs,git,github,vscode,figma&perline=6" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=cpp,ts,js,java,cs,react,nextjs,tailwind,nodejs,git,github,vscode,figma&perline=7" alt="Tech Stack" />
 </a>
 
 <br /><br />
 <img src="./assets/divider.svg" alt="divider" width="100%" />
 
-### 🍓 github stats
+### 🍓 contributions &amp; stats
 
 <table>
   <tr>
@@ -66,9 +99,6 @@
 <img src="https://streak-stats.demolab.com?user=kurzyrio&background=1e172a&border=a7f3d0&stroke=d8b4fe&ring=ffb7d5&fire=ffb7d5&currStreakNum=f3e8ff&sideNums=f3e8ff&currStreakLabel=ffb7d5&sideLabels=d8b4fe&dates=cbd5e1&border_radius=16" alt="GitHub Streak" />
 
 <br /><br />
-<img src="./assets/divider.svg" alt="divider" width="100%" />
-
-### 🌸 contribution activity
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=kurzyrio&bg_color=1e172a&color=ffb7d5&line=d8b4fe&point=a7f3d0&area=true&area_color=ffb7d5&hide_border=false&border_color=ffb7d5&radius=16&custom_title=kurzyrio's%20pastel%20contribution%20graph%20%E2%9C%A7" alt="kurzyrio contribution graph" width="100%" />
 

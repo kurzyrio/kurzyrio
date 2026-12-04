@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 215" width="430" height="215" role="img" aria-label="Currently cooking card">
+  <defs>
+    <linearGradient id="cardBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e172a"/>
+      <stop offset="100%" stop-color="#221b33"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="426" height="211" rx="20" fill="url(#cardBg2)" stroke="#d8b4fe" stroke-opacity="0.7" stroke-width="2"/>
+  <!-- Header -->
+  <circle cx="24" cy="24" r="5" fill="#d8b4fe"/>
+  <circle cx="42" cy="24" r="5" fill="#bae6fd"/>
+  <circle cx="60" cy="24" r="5" fill="#ffb7d5"/>
+  <text x="80" y="28" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#d8b4fe" letter-spacing="0.5">
+    ✨ currently_cooking.log
+  </text>
+  <line x1="18" y1="42" x2="412" y2="42" stroke="#d8b4fe" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Items -->
+  <g font-family="'Segoe UI', system-ui, sans-serif">
+    <rect x="20" y="56" width="390" height="36" rx="10" fill="#ffb7d5" fill-opacity="0.10" stroke="#ffb7d5" stroke-opacity="0.25"/>
+    <text x="34" y="79" font-size="12.5" font-weight="600" fill="#ffc8e2">🎮 You're IT! 2.0</text>
+    <text x="165" y="79" font-size="12" fill="#e2e8f0">C++17 / SFML 3 server tycoon</text>
+
+    <rect x="20" y="102" width="390" height="36" rx="10" fill="#d8b4fe" fill-opacity="0.10" stroke="#d8b4fe" stroke-opacity="0.25"/>
+    <text x="34" y="125" font-size="12.5" font-weight="600" fill="#e9d5ff">🚌 SkwelaDabaw</text>
+    <text x="165" y="125" font-size="12" fill="#e2e8f0">Davao student transit companion</text>
+
+    <rect x="20" y="148" width="390" height="36" rx="10" fill="#a7f3d0" fill-opacity="0.10" stroke="#a7f3d0" stroke-opacity="0.25"/>
+    <text x="34" y="171" font-size="12.5" font-weight="600" fill="#a7f3d0">🐾 RZXCore &amp; Pets</text>
+    <text x="165" y="171" font-size="12" fill="#e2e8f0">Java plugin systems &amp; companions</text>
+  </g>
+</svg>
