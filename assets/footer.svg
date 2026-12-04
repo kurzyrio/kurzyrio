@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" role="img" aria-label="pastel kawaii footer">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb7d5" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#d8b4fe" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a7f3d0" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a7f3d0" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#ffb7d5" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#d8b4fe" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,45 C180,10 320,85 520,40 C700,0 800,70 900,35 L900,100 L0,100 Z" fill="url(#waveGrad1)"/>
+  <path d="M0,60 C220,90 400,15 620,55 C760,80 840,40 900,55 L900,100 L0,100 Z" fill="url(#waveGrad2)"/>
+  <text x="450" y="76" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#f3e8ff" letter-spacing="0.5">
+    thank you for visiting my corner of the internet (｡•ᴗ•｡)♡  •  @kurzyrio
+  </text>
+</svg>
