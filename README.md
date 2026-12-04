@@ -100,9 +100,7 @@
 
 <br /><br />
 
-### 🌸 pastel contribution calendar
-
-<img src="https://ghchart.rshah.org/ffb7d5/kurzyrio" alt="kurzyrio pastel pink contribution chart" width="100%" />
+<img src="./assets/contributions-card.svg" alt="kurzyrio pastel contribution garden" width="100%" />
 
 <br /><br />
 

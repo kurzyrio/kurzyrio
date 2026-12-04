@@ -3,18 +3,23 @@
   <text x="24" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#d8b4fe">
     🎀 most used languages
   </text>
+  <path d="M402 18 Q402 25 409 25 Q402 25 402 32 Q402 25 395 25 Q402 25 402 18 Z" fill="#ffb7d5">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.1s" begin="0.8s" repeatCount="indefinite"/>
+  </path>
   <line x1="24" y1="48" x2="406" y2="48" stroke="#d8b4fe" stroke-opacity="0.2" stroke-width="1"/>
 
-  <!-- Stacked Pastel Progress Bar -->
+  <!-- Animated Stacked Pastel Progress Bar -->
   <rect x="24" y="64" width="382" height="10" rx="5" fill="#2d2240"/>
-  <rect x="24" y="64" width="127" height="10" rx="5" fill="#ffb7d5"/>
-  <rect x="148" y="64" width="85" height="10" fill="#d8b4fe"/>
-  <rect x="233" y="64" width="45" height="10" fill="#a7f3d0"/>
-  <rect x="278" y="64" width="45" height="10" fill="#bae6fd"/>
-  <rect x="323" y="64" width="42" height="10" fill="#fde68a"/>
-  <rect x="365" y="64" width="41" height="10" rx="5" fill="#f9a8d4"/>
+  <g>
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="2.8s" repeatCount="indefinite"/>
+    <rect x="24" y="64" width="127" height="10" rx="5" fill="#ffb7d5"/>
+    <rect x="148" y="64" width="85" height="10" fill="#d8b4fe"/>
+    <rect x="233" y="64" width="45" height="10" fill="#a7f3d0"/>
+    <rect x="278" y="64" width="45" height="10" fill="#bae6fd"/>
+    <rect x="323" y="64" width="42" height="10" fill="#fde68a"/>
+    <rect x="365" y="64" width="41" height="10" rx="5" fill="#f9a8d4"/>
+  </g>
 
-  <!-- Language Legend (2 columns) -->
   <g font-family="'Segoe UI', system-ui, sans-serif" font-size="13" fill="#f3e8ff">
     <circle cx="30" cy="100" r="5" fill="#ffb7d5"/>
     <text x="42" y="104" font-weight="600">Java</text>
