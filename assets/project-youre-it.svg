@@ -1,21 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 148" width="430" height="148" role="img" aria-label="Youre-IT-2.0 project card">
-  <rect x="2" y="2" width="426" height="144" rx="18" fill="#1e172a" stroke="#ffb7d5" stroke-opacity="0.75" stroke-width="2"/>
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="3.0s" repeatCount="indefinite"/>
-    <rect x="20" y="20" width="38" height="38" rx="11" fill="#ffb7d5" fill-opacity="0.18" stroke="#ffb7d5" stroke-opacity="0.5"/>
-    <text x="39" y="45" text-anchor="middle" font-size="18">🖥️</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 140" width="430" height="140" role="img" aria-label="Youre-IT-2.0">
+  <rect x="2" y="2" width="426" height="136" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="2" y="2" width="4" height="136" rx="2" fill="#38bdf8" opacity="0.85"/>
+  <!-- Geometric Terminal/Chip Icon -->
+  <g transform="translate(22, 20)">
+    <rect x="0" y="0" width="34" height="34" rx="8" fill="#111827" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <polyline points="10,13 15,17 10,21" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="17" y1="21" x2="24" y2="21" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
   </g>
-  <text x="70" y="37" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#ffc8e2">Youre-IT-2.0</text>
-  <text x="70" y="54" font-family="'Segoe UI', sans-serif" font-size="11.5" fill="#cbd5e1">kurzyrio/Youre-IT-2.0</text>
-  <rect x="330" y="22" width="80" height="24" rx="12" fill="#ffb7d5" fill-opacity="0.16" stroke="#ffb7d5" stroke-opacity="0.45"/>
-  <circle cx="345" cy="34" r="4" fill="#ffb7d5">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite"/>
+  <text x="68" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Youre-IT-2.0</text>
+  <text x="68" y="50" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748b">kurzyrio/Youre-IT-2.0</text>
+
+  <rect x="330" y="20" width="80" height="22" rx="6" fill="#111827" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <circle cx="343" cy="31" r="3.5" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <text x="355" y="38" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#ffc8e2">C++17</text>
-  <text x="20" y="88" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#f3e8ff">2.5D Pixel-Art AI Server Tycoon &amp; IT Life</text>
-  <text x="20" y="106" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#f3e8ff">Simulation built with SFML 3.</text>
-  <text x="20" y="130" font-family="'Segoe UI', sans-serif" font-size="11" fill="#ffb7d5">✦ game-dev  •  pixel-art  •  simulation</text>
-  <path d="M402 118 Q402 124 408 124 Q402 124 402 130 Q402 124 396 124 Q402 124 402 118 Z" fill="#fde68a">
-    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
-  </path>
+  <text x="353" y="35" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7dd3fc">C++17</text>
+
+  <text x="22" y="82" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#cbd5e1">2.5D Pixel-Art AI Server Tycoon &amp; IT Life</text>
+  <text x="22" y="100" font-family="'Segoe UI', sans-serif" font-size="12.5" fill="#cbd5e1">Simulation built with SFML 3.</text>
+  <text x="22" y="124" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#38bdf8">engine  •  simulation  •  sfml3</text>
 </svg>

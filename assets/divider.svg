@@ -1,25 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 32" width="900" height="32" role="img" aria-label="pastel sparkle divider">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="img" aria-label="section divider">
   <defs>
-    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffb7d5" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#ffb7d5" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#d8b4fe" stop-opacity="0.9"/>
-      <stop offset="70%" stop-color="#a7f3d0" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#a7f3d0" stop-opacity="0"/>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <line x1="40" y1="16" x2="380" y2="16" stroke="url(#lineGrad)" stroke-width="1.5" stroke-linecap="round"/>
-  <line x1="520" y1="16" x2="860" y2="16" stroke="url(#lineGrad)" stroke-width="1.5" stroke-linecap="round"/>
-  <text x="415" y="20.5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="13" fill="#fde68a">
-    ✦
-    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
-  </text>
-  <text x="450" y="20.5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="14" fill="#ffb7d5">
-    ♡
-    <animate attributeName="opacity" values="0.6;1;0.6" dur="1.8s" repeatCount="indefinite"/>
-  </text>
-  <text x="485" y="20.5" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="13" fill="#a7f3d0">
-    ✦
-    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
-  </text>
+  <line x1="40" y1="12" x2="432" y2="12" stroke="url(#divGrad)" stroke-width="1"/>
+  <line x1="468" y1="12" x2="860" y2="12" stroke="url(#divGrad)" stroke-width="1"/>
+  <rect x="447" y="9" width="6" height="6" rx="1" transform="rotate(45 450 12)" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
 </svg>

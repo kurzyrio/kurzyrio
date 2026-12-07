@@ -1,54 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 215" width="430" height="215" role="img" aria-label="Currently cooking card">
-  <defs>
-    <linearGradient id="cardBg2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1e172a"/>
-      <stop offset="100%" stop-color="#221b33"/>
-    </linearGradient>
-  </defs>
-  <rect x="2" y="2" width="426" height="211" rx="20" fill="url(#cardBg2)" stroke="#d8b4fe" stroke-opacity="0.7" stroke-width="2"/>
-  <circle cx="24" cy="24" r="5" fill="#d8b4fe">
-    <animate attributeName="opacity" values="0.65;1;0.65" dur="2.4s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 205" width="430" height="205" role="img" aria-label="Active builds">
+  <rect x="2" y="2" width="426" height="201" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="2" y="2" width="426" height="36" rx="14" fill="#111827"/>
+  <rect x="2" y="26" width="426" height="12" fill="#111827"/>
+  <line x1="2" y1="38" x2="428" y2="38" stroke="#1e293b" stroke-width="1"/>
+
+  <circle cx="22" cy="20" r="3.5" fill="#818cf8">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="42" cy="24" r="5" fill="#bae6fd">
-    <animate attributeName="opacity" values="0.65;1;0.65" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="60" cy="24" r="5" fill="#ffb7d5">
-    <animate attributeName="opacity" values="0.65;1;0.65" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
-  </circle>
-  <text x="80" y="28" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#d8b4fe" letter-spacing="0.5">
-    ✨ currently_cooking.log
+  <text x="36" y="24" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#94a3b8" letter-spacing="0.6">
+    ACTIVE.BUILDS
   </text>
-  <path d="M402 16 Q402 23 409 23 Q402 23 402 30 Q402 23 395 23 Q402 23 402 16 Z" fill="#ffb7d5">
-    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
-  </path>
-  <line x1="18" y1="42" x2="412" y2="42" stroke="#d8b4fe" stroke-opacity="0.2" stroke-width="1"/>
 
   <g font-family="'Segoe UI', system-ui, sans-serif">
-    <g>
-      <rect x="20" y="56" width="390" height="36" rx="10" fill="#ffb7d5" fill-opacity="0.10" stroke="#ffb7d5" stroke-opacity="0.25"/>
-      <circle cx="395" cy="74" r="3.5" fill="#ffb7d5">
-        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
-      </circle>
-      <text x="34" y="79" font-size="12.5" font-weight="600" fill="#ffc8e2">🎮 You're IT! 2.0</text>
-      <text x="165" y="79" font-size="12" fill="#e2e8f0">C++17 / SFML 3 server tycoon</text>
-    </g>
+    <rect x="18" y="52" width="394" height="40" rx="8" fill="#111827" stroke="#1e293b"/>
+    <circle cx="34" cy="72" r="3.5" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="48" y="76" font-size="13" font-weight="700" fill="#f8fafc">Youre-IT-2.0</text>
+    <text x="160" y="76" font-size="12" fill="#94a3b8">C++17 / SFML 3 server tycoon</text>
 
-    <g>
-      <rect x="20" y="102" width="390" height="36" rx="10" fill="#d8b4fe" fill-opacity="0.10" stroke="#d8b4fe" stroke-opacity="0.25"/>
-      <circle cx="395" cy="120" r="3.5" fill="#d8b4fe">
-        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
-      </circle>
-      <text x="34" y="125" font-size="12.5" font-weight="600" fill="#e9d5ff">🚌 SkwelaDabaw</text>
-      <text x="165" y="125" font-size="12" fill="#e2e8f0">Davao student transit companion</text>
-    </g>
+    <rect x="18" y="100" width="394" height="40" rx="8" fill="#111827" stroke="#1e293b"/>
+    <circle cx="34" cy="120" r="3.5" fill="#818cf8">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="48" y="124" font-size="13" font-weight="700" fill="#f8fafc">SkwelaDabaw</text>
+    <text x="160" y="124" font-size="12" fill="#94a3b8">Davao offline transit companion</text>
 
-    <g>
-      <rect x="20" y="148" width="390" height="36" rx="10" fill="#a7f3d0" fill-opacity="0.10" stroke="#a7f3d0" stroke-opacity="0.25"/>
-      <circle cx="395" cy="166" r="3.5" fill="#a7f3d0">
-        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" begin="1.2s" repeatCount="indefinite"/>
-      </circle>
-      <text x="34" y="171" font-size="12.5" font-weight="600" fill="#a7f3d0">🐾 RZXCore &amp; Pets</text>
-      <text x="165" y="171" font-size="12" fill="#e2e8f0">Java plugin systems &amp; companions</text>
-    </g>
+    <rect x="18" y="148" width="394" height="40" rx="8" fill="#111827" stroke="#1e293b"/>
+    <circle cx="34" cy="168" r="3.5" fill="#34d399">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="48" y="172" font-size="13" font-weight="700" fill="#f8fafc">RZXCore &amp; Pets</text>
+    <text x="160" y="172" font-size="12" fill="#94a3b8">Java modular plugin architecture</text>
   </g>
 </svg>

@@ -1,48 +1,47 @@
 <div align="center">
 
-<!-- Cute Pastel Kawaii Header -->
-<img src="./assets/header.svg" alt="whynotlisten (@kurzyrio) pastel kawaii banner" width="100%" />
+<!-- Sleek Animated Hero Banner -->
+<img src="./assets/header.svg" alt="whynotlisten (@kurzyrio) banner" width="100%" />
 
 <br />
 
-<!-- Animated Typing Bio -->
+<!-- Minimal Monospace Typing Line -->
 <a href="https://github.com/kurzyrio">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=3200&pause=1000&color=FFB7D5&center=true&vCenter=true&width=640&lines=hi%2C+i'm+whynotlisten+(%E2%97%95%E2%80%BF%E2%97%95%E2%9C%BF)+he%2Fhim;building+You're+IT!+2.0+(2.5D+pixel+tycoon+%E2%9C%A7);crafting+SkwelaDabaw+for+Davao+students+%F0%9F%8C%B8;C%2B%2B17+%E2%80%A2+TypeScript+%E2%80%A2+Java+%E2%80%A2+Pixel+Art" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=640&lines=whynotlisten+%2F%2F+%40kurzyrio;building+You're+IT!+2.0+(C%2B%2B17+%2F+SFML+3);crafting+SkwelaDabaw+for+Davao+students;systems+%E2%80%A2+game+engines+%E2%80%A2+offline-first+apps" alt="Typing SVG" />
 </a>
 
 <br />
 
-<!-- Pastel Social & Portfolio Badges -->
+<!-- Clean Dark Domain Badges -->
 <p>
   <a href="https://kurzyrio.dev">
-    <img src="https://img.shields.io/badge/kurzyrio.dev-FFB7D5?style=for-the-badge&logo=sparkles&logoColor=1e172a" alt="kurzyrio.dev" />
+    <img src="https://img.shields.io/badge/kurzyrio.dev-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="kurzyrio.dev" />
   </a>
   <a href="https://kurzyrio.me">
-    <img src="https://img.shields.io/badge/kurzyrio.me-D8B4FE?style=for-the-badge&logo=starship&logoColor=1e172a" alt="kurzyrio.me" />
+    <img src="https://img.shields.io/badge/kurzyrio.me-0f172a?style=for-the-badge&logo=astro&logoColor=818cf8" alt="kurzyrio.me" />
   </a>
   <a href="https://rzxstudios.tech">
-    <img src="https://img.shields.io/badge/rzxstudios.tech-A7F3D0?style=for-the-badge&logo=gamepad&logoColor=1e172a" alt="rzxstudios.tech" />
+    <img src="https://img.shields.io/badge/rzxstudios.tech-0f172a?style=for-the-badge&logo=steam&logoColor=34d399" alt="rzxstudios.tech" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=kurzyrio&color=fde68a&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </p>
 
 <img src="./assets/divider.svg" alt="divider" width="100%" />
 
-<!-- Bento Grid: About Me + Currently Cooking -->
+<!-- Bento Grid: Profile Spec + Active Builds -->
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="./assets/about-card.svg" alt="About Me" width="100%" />
+      <img src="./assets/about-card.svg" alt="Profile Spec" width="100%" />
     </td>
     <td align="center" width="50%">
-      <img src="./assets/currently-card.svg" alt="Currently Cooking" width="100%" />
+      <img src="./assets/currently-card.svg" alt="Active Builds" width="100%" />
     </td>
   </tr>
 </table>
 
 <img src="./assets/divider.svg" alt="divider" width="100%" />
 
-### 🌸 highlighted projects
+### `// SELECTED PROJECTS`
 
 <table>
   <tr>
@@ -71,39 +70,16 @@
   </tr>
 </table>
 
-<br />
 <img src="./assets/divider.svg" alt="divider" width="100%" />
 
-### 🎀 tech stack &amp; tools
+### `// STACK & TOOLING`
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=cpp,ts,js,java,cs,react,nextjs,tailwind,nodejs,git,github,vscode,figma&perline=7" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=cpp,ts,js,java,cs,react,nextjs,tailwind,nodejs,git,github,vscode,figma&theme=dark&perline=7" alt="Tech Stack" />
 </a>
 
 <br /><br />
-<img src="./assets/divider.svg" alt="divider" width="100%" />
 
-### 🍓 contributions &amp; stats
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="./assets/stats-card.svg" alt="kurzyrio GitHub Stats" width="100%" />
-    </td>
-    <td align="center" width="50%">
-      <img src="./assets/langs-card.svg" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<img src="https://streak-stats.demolab.com?user=kurzyrio&background=1e172a&border=a7f3d0&stroke=d8b4fe&ring=ffb7d5&fire=ffb7d5&currStreakNum=f3e8ff&sideNums=f3e8ff&currStreakLabel=ffb7d5&sideLabels=d8b4fe&dates=cbd5e1&border_radius=16" alt="GitHub Streak" />
-
-<br /><br />
-
-<img src="./assets/contributions-card.svg" alt="kurzyrio pastel contribution garden" width="100%" />
-
-<br /><br />
-
-<img src="./assets/footer.svg" alt="thank you for visiting" width="100%" />
+<img src="./assets/footer.svg" alt="whynotlisten footer" width="100%" />
 
 </div>
