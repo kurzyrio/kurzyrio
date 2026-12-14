@@ -1,17 +1,14 @@
-<div align="center">
+### whynotlisten
 
-<img src="./assets/study-room.svg" alt="whynotlisten's study room" width="100%" />
+Software developer building games, offline-first web apps, and Java plugins.
 
-<p>
-  <sub>
-    <a href="https://github.com/kurzyrio/Youre-IT-2.0">Youre-IT-2.0</a> ·
-    <a href="https://github.com/kurzyrio/SkwelaDabaw">SkwelaDabaw</a> ·
-    <a href="https://github.com/kurzyrio/RZXCore">RZXCore</a> ·
-    <a href="https://github.com/kurzyrio/RZXPets">RZXPets</a> ·
-    <a href="https://kurzyrio.dev">kurzyrio.dev</a> ·
-    <a href="https://kurzyrio.me">kurzyrio.me</a> ·
-    <a href="https://rzxstudios.tech">rzxstudios.tech</a>
-  </sub>
-</p>
+**Projects**
+- [You're IT! 2.0](https://github.com/kurzyrio/Youre-IT-2.0) — 2.5D pixel-art server tycoon and IT life simulation (`C++17`, `SFML 3`)
+- [SkwelaDabaw](https://github.com/kurzyrio/SkwelaDabaw) — Offline-first campus, transit, and timetable companion for students (`TypeScript`)
+- [RZXCore](https://github.com/kurzyrio/RZXCore) — Modular core framework and shared utilities (`Java`)
+- [RZXPets](https://github.com/kurzyrio/RZXPets) — Companion pets plugin with custom behaviors and cosmetics (`Java`)
 
-</div>
+**Links**
+- [kurzyrio.dev](https://kurzyrio.dev)
+- [kurzyrio.me](https://kurzyrio.me)
+- [rzxstudios.tech](https://rzxstudios.tech)
