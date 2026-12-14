@@ -1,7 +1,17 @@
-<img src="./assets/banner.jpg" alt="sunset study desk" width="100%" />
+<div align="center">
 
-### whynotlisten
+<img src="./assets/study-room.svg" alt="whynotlisten's study room" width="100%" />
 
-Building [You're IT! 2.0](https://github.com/kurzyrio/Youre-IT-2.0) (`C++17` / `SFML 3`), [SkwelaDabaw](https://github.com/kurzyrio/SkwelaDabaw) (`TypeScript`), and [RZXCore](https://github.com/kurzyrio/RZXCore) / [RZXPets](https://github.com/kurzyrio/RZXPets) (`Java`).
+<p>
+  <sub>
+    <a href="https://github.com/kurzyrio/Youre-IT-2.0">Youre-IT-2.0</a> ·
+    <a href="https://github.com/kurzyrio/SkwelaDabaw">SkwelaDabaw</a> ·
+    <a href="https://github.com/kurzyrio/RZXCore">RZXCore</a> ·
+    <a href="https://github.com/kurzyrio/RZXPets">RZXPets</a> ·
+    <a href="https://kurzyrio.dev">kurzyrio.dev</a> ·
+    <a href="https://kurzyrio.me">kurzyrio.me</a> ·
+    <a href="https://rzxstudios.tech">rzxstudios.tech</a>
+  </sub>
+</p>
 
-[kurzyrio.dev](https://kurzyrio.dev) · [kurzyrio.me](https://kurzyrio.me) · [rzxstudios.tech](https://rzxstudios.tech)
+</div>
